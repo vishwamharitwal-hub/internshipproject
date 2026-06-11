@@ -1,0 +1,57 @@
+.pillars {
+  padding: 6rem 0;
+  background-color: var(--color-bg-dark);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+}
+
+.pillar-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.pillar-icon-wrapper {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.pillar-icon {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  color: var(--color-gold-primary);
+  margin-right: 1.5rem;
+  opacity: 0.8;
+}
+
+.pillar-line {
+  flex-grow: 1;
+  height: 1px;
+  background: linear-gradient(to right, rgba(230, 185, 61, 0.3), transparent);
+}
+
+.pillar-title {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: var(--color-text-main);
+  letter-spacing: 0.5px;
+}
+
+.pillar-description {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 992px) {
+  .pillars-grid {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+}

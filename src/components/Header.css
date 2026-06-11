@@ -1,0 +1,112 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 2rem 0;
+  z-index: 1000;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.logo-icon {
+  width: 30px;
+  height: 30px;
+  background-color: var(--color-accent-lime);
+  border-radius: 6px;
+  position: relative;
+  /* Very rough approximation of the logo shape */
+  clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+  transform: rotate(30deg);
+}
+
+.logo-text {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--color-text-main);
+  letter-spacing: 1px;
+  font-family: var(--font-primary);
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.nav-list li {
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: var(--color-text-main);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.nav-list li:hover {
+  color: var(--color-accent-lime);
+}
+
+.nav-list li.active {
+  color: var(--color-accent-lime);
+}
+
+.nav-dot {
+  width: 6px;
+  height: 6px;
+  background-color: var(--color-accent-lime);
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.cart-icon {
+  position: relative;
+  color: var(--color-text-main);
+  cursor: pointer;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.contact-btn {
+  padding: 0.6rem 1.5rem;
+  font-size: 0.9rem;
+  border-radius: 30px;
+}
+
+@media (max-width: 992px) {
+  .nav {
+    display: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .header-actions {
+    gap: 1rem;
+  }
+  .contact-btn {
+    display: none;
+  }
+}

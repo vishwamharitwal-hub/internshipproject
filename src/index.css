@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg-dark: #0f0f13; /* Very dark background from the image */
+  --color-bg-darker: #08080a;
+  --color-accent-lime: #e6b93d; /* Changed from lime green to Gold */
+  --color-text-main: #ffffff;
+  --color-text-muted: #a0aec0;
+  
+  /* Badge Colors */
+  --color-badge-yellow: #ffe46c;
+  --color-badge-orange: #ffb882;
+  --color-badge-purple: #cfaeff;
+  --color-text-orange: #ff5c35;
+  --color-text-yellow: #ffeb82;
+  
+  --font-primary: 'Montserrat', sans-serif;
+  --font-heading: 'Impact', 'Arial Black', sans-serif; /* For the thick compressed text */
+  
+  --transition-smooth: all 0.3s ease-in-out;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-primary);
+  line-height: 1.6;
+  color: var(--color-text-main);
+  background-color: var(--color-bg-dark);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition-smooth);
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-primary);
+  border: none;
+  outline: none;
+}
+
+/* Utilities */
+.container {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.btn-primary {
+  background-color: var(--color-accent-lime);
+  color: #000;
+  padding: 0.8rem 1.8rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 50px;
+  transition: var(--transition-smooth);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(230, 185, 61, 0.4);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 2.5rem;
+  transition: var(--transition-smooth);
+}
