@@ -13,10 +13,10 @@ const Footer = () => {
           </div>
           
           <nav className="footer-nav">
-            <a href="#home">Home</a>
+            <a href="#hero">Home</a>
+            <a href="#story">Story</a>
             <a href="#services">Services</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
+            <a href="https://wa.me/918955632343?text=Hi%20Marketix%2C%20I%20am%20interested%20in%20growing%20my%20business%20and%20would%20like%20to%20book%20a%20call!" target="_blank" rel="noopener noreferrer">Contact</a>
           </nav>
           
           <div className="footer-socials">

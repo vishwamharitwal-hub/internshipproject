@@ -32,7 +32,7 @@ const Hero = () => {
           </p>
 
           <div className="hero-actions-bottom">
-            <a href="https://wa.me/8955632343?text=Hi%20Marketix%2C%20I%20am%20interested%20in%20growing%20my%20business%20and%20would%20like%20to%20book%20a%20call!" target="_blank" rel="noopener noreferrer" className="btn-primary hero-main-btn" style={{ display: 'inline-flex', alignItems: 'center', textDecoration: 'none' }}>
+            <a href="https://wa.me/918955632343?text=Hi%20Marketix%2C%20I%20am%20interested%20in%20growing%20my%20business%20and%20would%20like%20to%20book%20a%20call!" target="_blank" rel="noopener noreferrer" className="btn-primary hero-main-btn" style={{ display: 'inline-flex', alignItems: 'center', textDecoration: 'none' }}>
               Book A Call
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ marginLeft: '8px' }}>
                 <line x1="5" y1="12" x2="19" y2="12"></line>
